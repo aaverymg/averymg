@@ -8,7 +8,7 @@ body {
 }
 
 canvas {
-    position: absolute;
+    position: fixed;
     left: 0;
     height: 100%;
     width: 100%;
@@ -99,19 +99,34 @@ button {
     order: 1;
 }
 
+#home {
+    align-items: center;
+    background-color: #F5F5FF;
+    color: #6769d0;
+    border-color: #6769d0;
+    font-size: medium;
+    font-weight: bold;
+}
+
+#subtext {
+    color: #6769d0;
+}
+
 a, a:visited {
     color: #6769d0;
 }
 
 .main {
     background-color: #F5F5FF;
-    padding: 10px;
+    padding: 15px;
 }
 
 .box {
     display: flex;
     align-items: center;
-    justify-content: center
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
 }
 
 #night {
@@ -128,6 +143,20 @@ a, a:visited {
     position: fixed;
     bottom: 0px;
     text-align: center;
+}
+
+#footer-proj {
+    background-color: transparent;
+    color: #6769d0;
+    font-style: italic;
+    font-size: 90%;
+    position: relative;
+    bottom: 0px;
+    text-align: center;
+}
+
+#project {
+    color: black;
 }
 
 #container {

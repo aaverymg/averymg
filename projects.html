@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>★★★★★</title>
+    <link rel="stylesheet" href="css\style.css">
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+    </style>
+    <script src="https://unpkg.com/hydra-synth"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.js" integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+    <script src="js/buttons.js"></script>
+    <script src="js/js.js"></script>
+</head>
+
+<body>
+<canvas id="hydraCanvas"></canvas>
+<script>
+        var hydra = new Hydra({
+            canvas: document.getElementById("hydraCanvas"),
+            detectAudio: false
+        });
+
+        osc(5)
+        .blend(solid(.4,.03,.9))
+        .sub(o1)
+        .modulate(noise(25))
+        .pixelate(25,25)
+        .brightness(-.25)
+        .saturate(.75)
+        .out(o0)
+
+        shape(4,.5,.5)
+        .mult(solid(.1,.1,0))
+        .scrollX(0,.1)
+        .out(o1)
+
+        render(o0)
+
+</script>
+
+    <br>
+    <div class="header">
+        <img src="media/star.gif" id="star">
+        <h2 id="name">avery ezra twinkachu</h2>
+        
+    </div>
+    <br>
+
+    </div>
+
+    <div class="box">
+
+     <div class="main">
+        <h3>projects</h3>
+        <p>i've made/worked on lots of things. here are some that i'm particularly excited about. contact me if you want to work on something together <3</p>
+        <hr>
+        <a href="https://youtu.be/R3nBFBSv5Zo?list=PLS8vwF3zUgR4&t=380" target="_blank" id="project"><h4>lockout bingo: for flame fatales 2026</h4></a>
+        <p id="subtext"><i>co-producer, game designer, camera operator</i></p>
+        <p>an interstitial segment series, inspired by <a href="https://www.youtube.com/@jetlagthegame" target="_blank">jet lag: the game</a>, utilizing speedrun lockout bingo mechanics. filmed at the mall of america</p>
+        <hr>
+        <a href="https://myserval.itch.io/metrognome" target="_blank" id="project"><h4>metrognome: for lady arcaders lag jam 2025</h4></a>
+        <p id="subtext"><i>composer, art/animation assistant</i></p>
+        <p>a musical toy, for the 2025 lag jam</p>
+        <hr>
+        <a href="https://youtu.be/et9svecGPBs" target="_blank" id="project"><h4>jsrf bingo: live at sgdq 2025</h4></a>
+        <p id="subtext"><i>producer, live dj, editor</i></p>
+        <p>a live-and-in-person jsrf bingo 1v1 showmatch, with live dj-ing</p>
+        <hr>
+        <a href="https://bsky.app/profile/twinkachu.jsrf.bingo/post/3n2cil3w5mk2x" target="_blank" id="project"><h4>split/screen</h4></a>
+        <p id="subtext"><i>livecode, hydra/css/midi</i></p>
+        <p>performed live with <a href="https://livecode.nyc/" target="_blank">livecode.nyc</a> for SPLIT/SCREEN in 2026. featuring live js/css/html editing, hydra midi control, and fft audio reactivity. my most complicated livecode workflow to date</p>
+        <hr>
+        <a href="https://www.mixcloud.com/ezranyc/its-house-music-summer/" target="_blank" id="project"><h4>summer house mix 2024</h4></a>
+        <p id="subtext"><i>dj mix</i></p>
+        <p>old dj mix that i'm particularly fond of</p>
+        <hr>
+        <a href="https://youtu.be/dp_9BvImKAg" target="_blank" id="project"><h4>buelfest 2024</h4></a>
+        <p id="subtext"><i>dj mix</i></p>
+        <p>obligatory silly one. cannot stress enough: real stupid</p>
+        </div>
+
+        <div class="box">
+            <a href="./index.html"><button id="home">home</button></a>
+        </div>
+   
+        <div id="footer-proj">
+    <footer>
+        <p id="footerText"></p>
+        <p id="footerName">~avery</p>
+    </footer>
+
+     </div>
+     </div>
+
+</body>
+    <script src="js\script.js" async></script>
+
+</html>
+
+
+
+
+
